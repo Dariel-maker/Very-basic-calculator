@@ -1,0 +1,49 @@
+body {
+    background-color: rgb(2, 2, 2);
+}
+
+h1 {
+    color: rgb(255, 255, 255);
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 40px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.number {
+    padding: 5px;
+    border-radius: 3px;
+    border: none;
+    width: 50px;
+    height: 45px;
+    margin: 3px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.operator {
+    padding: 5px;
+    border-radius: 3px;
+    border: none;
+    background-color: rgb(72, 147, 233);
+    color: white;
+    width: 50px;
+    height: 45px;
+    margin: 3px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#display {
+    width: 200px;
+    min-height: 40px;
+    border: 2px solid black;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 25px;
+    text-align: left;
+    color: rgb(255, 255, 255);
+    background-color: rgb(37, 84, 236);
+}
+
